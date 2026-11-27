@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
+import Logo from '@/components/Logo';
 import { CheckCircle, Briefcase, Clock, DollarSign, MapPin, Smartphone, Star, ArrowRight, Menu, X, Calendar, Shield } from 'lucide-react';
 
 export default function LandingPage() {
@@ -16,10 +17,8 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FF0000' }}>
-                <Briefcase size={24} style={{ color: '#000000' }} />
-              </div>
-              <span className="font-semibold text-lg" style={{ color: '#000000' }}>Crew</span>
+              <Logo size="lg" />
+              <span className="font-semibold text-lg" style={{ color: '#000000' }}>Tabeza Crew</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#how-it-works" className="text-sm" style={{ color: '#666' }}>How it works</a>
@@ -290,10 +289,8 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FF0000' }}>
-                  <Briefcase size={24} style={{ color: '#000000' }} />
-                </div>
-                <span className="font-semibold" style={{ color: '#000000' }}>Crew</span>
+                <Logo size="lg" />
+                <span className="font-semibold" style={{ color: '#000000' }}>Tabeza Crew</span>
               </div>
               <p className="text-sm" style={{ color: '#666' }}>
                 The marketplace for hospitality staff in Kenya.
@@ -364,8 +361,8 @@ const CREW_FAQS = [
     a: 'Pay is set per shift by the venue and shown upfront before you apply. Tips from customers are separate and go directly to you.',
   },
   {
-    q: 'Is there a cost to join as a waiter?',
-    a: 'No. Tabeza Crew is completely free to join and use.',
+    q: 'What kind of jobs are there?',
+    a: 'All kinds of hospitality and events roles. Waiters, bartenders and baristas for day-to-day service; bouncers and security for the door; rigging experts and stagehands for setup and breakdown; sound engineers, lighting techs and DJs for the show. Plus hosts, runners, barbacks, cashiers and cleaners. If a venue has a shift to cover, it gets posted here.',
   },
 ];
 
