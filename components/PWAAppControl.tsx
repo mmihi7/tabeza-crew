@@ -121,7 +121,9 @@ export default function PWAAppControl() {
       if (reg.installing) await newWorkerInstalled
       if (reg.waiting) {
         setUpdateAvailable(true)
-        setMessage('An update is ready to install.')
+        setMessage('Update found — applying…')
+        reg.waiting.postMessage({ type: 'SKIP_WAITING' })
+        window.setTimeout(() => window.location.reload(), 2000)
       } else {
         setUpdateAvailable(false)
         setMessage('Crew is up to date.')
@@ -131,17 +133,6 @@ export default function PWAAppControl() {
     } finally {
       setBusy(false)
     }
-  }
-
-  const applyUpdate = () => {
-    if (!registration?.waiting) {
-      void checkForUpdates()
-      return
-    }
-    setBusy(true)
-    registration.waiting.postMessage({ type: 'SKIP_WAITING' })
-    setMessage('Applying update…')
-    window.setTimeout(() => window.location.reload(), 2000)
   }
 
   return (
@@ -156,8 +147,7 @@ export default function PWAAppControl() {
       </div>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
         {!installed && deferredPrompt && <button type="button" onClick={installApp} disabled={busy} className="btn-primary" style={{ padding: '0.55rem 0.8rem', fontSize: '0.8rem' }}><Download size={15} style={{ marginRight: 5 }} />Install app</button>}
-        {installed && <button type="button" onClick={checkForUpdates} disabled={busy} className="btn-ghost" style={{ padding: '0.55rem 0.8rem', fontSize: '0.8rem' }}><RefreshCw size={15} style={{ marginRight: 5 }} />{busy ? 'Checking…' : 'Check for updates'}</button>}
-        {installed && updateAvailable && <button type="button" onClick={applyUpdate} disabled={busy} className="btn-primary" style={{ padding: '0.55rem 0.8rem', fontSize: '0.8rem' }}>Update now</button>}
+        {installed && <button type="button" onClick={checkForUpdates} disabled={busy} className="btn-primary" style={{ padding: '0.55rem 0.8rem', fontSize: '0.8rem' }}><RefreshCw size={15} style={{ marginRight: 5 }} />{busy ? 'Updating…' : 'Update'}</button>}
       </div>
       {message && <p role="status" style={{ color: 'var(--text-secondary)', fontSize: '0.75rem', marginTop: '0.55rem' }}>{message}</p>}
       {!installed && !deferredPrompt && <p style={{ color: 'var(--text-secondary)', fontSize: '0.75rem', marginTop: '0.55rem' }}>{isIos ? 'In Safari, tap Share, then “Add to Home Screen.”' : 'Use your browser’s menu and choose “Install app” or “Add to Home Screen.”'}</p>}
