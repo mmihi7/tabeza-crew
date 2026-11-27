@@ -104,7 +104,7 @@ export function JobPostingCard({ posting, onApply, applied = false, accepted = f
             padding: '0.4rem 1rem', fontSize: '0.8rem',
             ...(isAccepted ? {
               background: 'var(--amber)', border: 'none', borderRadius: '0.5rem',
-              color: '#1a1a2e', fontWeight: 600, cursor: 'pointer',
+              color: '#000000', fontWeight: 600, cursor: 'pointer',
             } : {}),
           }} 
           onClick={isAccepted ? onCheckin : onApply}

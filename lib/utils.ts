@@ -3,7 +3,7 @@ export function formatCurrency(amount: number): string {
 }
 
 export function getDefaultAvatarStyle(name: string): { background: string; initials: string } {
-  const palette = ['#FFA500', '#3b82f6', '#10b981', '#ef4444', '#8b5cf6']
+  const palette = ['#FF0000', '#3b82f6', '#10b981', '#ef4444', '#8b5cf6']
   const hash = name.split('').reduce((a, b) => a + b.charCodeAt(0), 0)
   const background = palette[hash % palette.length]
   const parts = name.trim().split(/\s+/).filter(Boolean)

@@ -509,7 +509,7 @@ export default function JobsPage() {
                                 cursor: checkinLoading === (shift.shiftId || shift.id) ? 'not-allowed' : 'pointer',
                                 background: 'var(--amber)',
                                 border: 'none',
-                                color: '#1a1a2e',
+                                color: '#000000',
                                 opacity: checkinLoading === (shift.shiftId || shift.id) ? 0.6 : 1,
                               }}
                             >

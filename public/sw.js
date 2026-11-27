@@ -5,14 +5,14 @@
 // Version bump this string to force cache refresh on deploy.
 // ============================================================
 
-const CACHE_NAME = 'tabeza-crew-v1'
+const CACHE_NAME = 'tabeza-crew-v2'
 const OFFLINE_URL = '/offline'
 
 // Assets to pre-cache on install (static files only - no Next.js routes)
 const PRECACHE_URLS = [
   '/manifest.json',
   '/icons/icon.svg',
-  '/icons/icon-maskable.svg',
+  '/icons/icon-maskable-192.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
 ]

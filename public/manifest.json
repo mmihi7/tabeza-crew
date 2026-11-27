@@ -1,15 +1,21 @@
 {
-  "name": "Crew",
-  "short_name": "Crew",
+  "name": "Tabeza Crew",
+  "short_name": "Tabeza Crew",
   "description": "The waiter app for Tabeza hospitality venues",
+  "id": "/waiter",
   "start_url": "/waiter",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#FFA500",
-  "theme_color": "#FFA500",
   "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF0000",
   "lang": "en",
-  "categories": ["business", "productivity"],
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",
@@ -36,23 +42,44 @@
       "purpose": "maskable"
     },
     {
+      "src": "/icons/icon-monochrome-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "monochrome"
+    },
+    {
       "src": "/icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     }
   ],
-  "screenshots": [],
   "shortcuts": [
     {
       "name": "My Tables",
+      "short_name": "Tables",
       "url": "/waiter",
-      "description": "View your active tables"
+      "description": "View your active tables",
+      "icons": [
+        {
+          "src": "/icons/shortcut-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "Job Openings",
+      "short_name": "Jobs",
       "url": "/waiter/jobs",
-      "description": "Browse open shifts"
+      "description": "Browse open shifts",
+      "icons": [
+        {
+          "src": "/icons/shortcut-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }

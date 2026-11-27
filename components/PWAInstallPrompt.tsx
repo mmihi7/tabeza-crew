@@ -79,8 +79,8 @@ export default function PWAInstallPrompt() {
       margin: '0 auto',
     }}>
       <div style={{
-        background: '#1a1a2e',
-        border: '1px solid rgba(255,165,0,0.3)',
+        background: '#000000',
+        border: '1px solid rgba(255, 0, 0,0.3)',
         borderRadius: 16,
         padding: '1rem 1.125rem',
         boxShadow: '0 8px 32px rgba(0,0,0,0.4)',
@@ -91,12 +91,12 @@ export default function PWAInstallPrompt() {
         {/* Icon */}
         <div style={{
           width: 44, height: 44, borderRadius: 10,
-          background: 'rgba(255,165,0,0.15)',
-          border: '1px solid rgba(255,165,0,0.3)',
+          background: 'rgba(255, 0, 0,0.15)',
+          border: '1px solid rgba(255, 0, 0,0.3)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           flexShrink: 0,
         }}>
-          <Smartphone size={22} style={{ color: '#FFA500' }} />
+          <Smartphone size={22} style={{ color: '#FF0000' }} />
         </div>
 
         {/* Text */}
@@ -114,8 +114,8 @@ export default function PWAInstallPrompt() {
           onClick={handleInstall}
           disabled={installing}
           style={{
-            background: '#FFA500',
-            color: '#1a1a2e',
+            background: '#FF0000',
+            color: '#000000',
             border: 'none',
             borderRadius: 8,
             padding: '0.5rem 0.875rem',

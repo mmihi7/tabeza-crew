@@ -131,7 +131,7 @@ export default function PublicProfilePreviewPage() {
 
         {/* ── Marketplace Card Preview ── */}
         <div style={{
-          background: '#1a1a2e',
+          background: '#000000',
           border: `1px solid ${isMarketplaceReady ? 'rgba(16,185,129,0.3)' : 'rgba(239,68,68,0.2)'}`,
           borderRadius: '0.75rem',
           overflow: 'hidden',
@@ -455,8 +455,8 @@ export default function PublicProfilePreviewPage() {
                     fontWeight: 500,
                     padding: '0.2rem 0.6rem',
                     borderRadius: '999px',
-                    background: 'rgba(255,165,0,0.08)',
-                    border: '1px solid rgba(255,165,0,0.15)',
+                    background: 'rgba(255, 0, 0,0.08)',
+                    border: '1px solid rgba(255, 0, 0,0.15)',
                     color: 'var(--amber)',
                   }}>
                     {skill.name}

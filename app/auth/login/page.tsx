@@ -352,7 +352,7 @@ function LoadingSpinner() {
       style={{
         width: 14, height: 14, borderRadius: '50%',
         border: '2px solid rgba(26,26,46,0.3)',
-        borderTopColor: '#1a1a2e',
+        borderTopColor: '#000000',
         display: 'inline-block',
         animation: 'spin 0.6s linear infinite',
       }}

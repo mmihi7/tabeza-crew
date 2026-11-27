@@ -132,7 +132,7 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
     >
       <div
         style={{
-          background: '#1a1a2e',
+          background: '#000000',
           borderRadius: '1rem',
           maxWidth: 520,
           width: '100%',
@@ -182,13 +182,13 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
                   display: 'flex', alignItems: 'center', gap: '0.5rem',
                   padding: '0.5rem 0.7rem',
                   borderRadius: '0.6rem',
-                  background: active ? 'rgba(255,165,0,0.14)' : 'rgba(255,255,255,0.04)',
-                  border: `1px solid ${active ? 'rgba(255,165,0,0.55)' : 'rgba(255,255,255,0.1)'}`,
+                  background: active ? 'rgba(255, 0, 0,0.14)' : 'rgba(255,255,255,0.04)',
+                  border: `1px solid ${active ? 'rgba(255, 0, 0,0.55)' : 'rgba(255,255,255,0.1)'}`,
                   cursor: 'pointer',
                   textAlign: 'left',
                 }}
               >
-                <Icon size={16} style={{ color: active ? '#FFA500' : 'rgba(255,255,255,0.5)', flexShrink: 0 }} />
+                <Icon size={16} style={{ color: active ? '#FF0000' : 'rgba(255,255,255,0.5)', flexShrink: 0 }} />
                 <span>
                   <span style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: active ? '#fff' : 'rgba(255,255,255,0.75)' }}>
                     {label}
@@ -248,7 +248,7 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
               <input
                 type="range" min="1" max="3" step="0.05" value={zoom}
                 onChange={(e) => setZoom(parseFloat(e.target.value))}
-                style={{ width: '100%', accentColor: '#FFA500', height: 4, borderRadius: 2, outline: 'none', appearance: 'none' }}
+                style={{ width: '100%', accentColor: '#FF0000', height: 4, borderRadius: 2, outline: 'none', appearance: 'none' }}
               />
             </div>
             <button onClick={() => setZoom(z => Math.min(3, +(z + 0.1).toFixed(2)))} style={ctrlBtn}>
@@ -306,7 +306,7 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
                     <div style={{ fontSize: '0.42rem', color: 'rgba(255,255,255,0.5)', marginTop: '0.1rem' }}>
                       Waiter · Bartender
                     </div>
-                    <div style={{ display: 'flex', gap: '0.1rem', marginTop: '0.18rem', color: 'rgba(255,165,0,0.9)' }}>
+                    <div style={{ display: 'flex', gap: '0.1rem', marginTop: '0.18rem', color: 'rgba(255, 0, 0,0.9)' }}>
                       {Array.from({ length: 5 }).map((_, i) => (
                         <svg key={i} width="6" height="6" viewBox="0 0 24 24" fill="currentColor">
                           <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
@@ -339,9 +339,9 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
               display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem',
               padding: '0.85rem',
               borderRadius: '0.7rem',
-              background: '#FFA500',
+              background: '#FF0000',
               border: 'none',
-              color: '#1a1a2e',
+              color: '#000000',
               fontSize: '0.9rem',
               fontWeight: 700,
               cursor: saving ? 'default' : 'pointer',

@@ -5,13 +5,13 @@ import { AuthProvider } from '@/contexts/AuthContext'
 import PWAInstallPrompt from '@/components/PWAInstallPrompt'
 
 export const metadata: Metadata = {
-  title: 'Crew',
+  title: 'Tabeza Crew',
   description: 'The waiter app for Tabeza hospitality venues',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'Crew',
+    title: 'Tabeza Crew',
     startupImage: '/icons/icon-512.png',
   },
   other: {
@@ -27,8 +27,8 @@ export const viewport: Viewport = {
   userScalable: false,
   viewportFit: 'cover',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#FFA500' },
-    { media: '(prefers-color-scheme: dark)',  color: '#FFA500' },
+    { media: '(prefers-color-scheme: light)', color: '#FF0000' },
+    { media: '(prefers-color-scheme: dark)',  color: '#FF0000' },
   ],
 }
 
@@ -50,19 +50,27 @@ export default function RootLayout({
           });
         `}} />
         {/* Favicon */}
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+        <link rel="icon" href="/favicon.ico" sizes="48x48" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff0000" />
 
         {/* iOS PWA splash / status bar */}
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="apple-mobile-web-app-title" content="Crew" />
+        <meta name="apple-mobile-web-app-title" content="Tabeza Crew" />
         <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="theme-color" content="#FF0000" />
+        <meta name="application-name" content="Tabeza Crew" />
 
         {/* MS Tile */}
-        <meta name="msapplication-TileColor" content="#FFA500" />
+        <meta name="msapplication-TileColor" content="#FF0000" />
         <meta name="msapplication-tap-highlight" content="no" />
+
+        {/* Brand typeface */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
       </head>
       <body>
         <AuthProvider>

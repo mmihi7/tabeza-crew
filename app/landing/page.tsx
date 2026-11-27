@@ -16,10 +16,10 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FFA500' }}>
-                <Briefcase size={24} style={{ color: '#1a1a2e' }} />
+              <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FF0000' }}>
+                <Briefcase size={24} style={{ color: '#000000' }} />
               </div>
-              <span className="font-semibold text-lg" style={{ color: '#1a1a2e' }}>Crew</span>
+              <span className="font-semibold text-lg" style={{ color: '#000000' }}>Crew</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#how-it-works" className="text-sm" style={{ color: '#666' }}>How it works</a>
@@ -28,7 +28,7 @@ export default function LandingPage() {
               <button
                 onClick={() => router.push('/auth/login')}
                 className="px-4 py-2 rounded-lg text-sm font-medium"
-                style={{ backgroundColor: '#FFA500', color: '#1a1a2e' }}
+                style={{ backgroundColor: '#FF0000', color: '#000000' }}
               >
                 Sign In
               </button>
@@ -37,7 +37,7 @@ export default function LandingPage() {
               className="md:hidden"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
-              {mobileMenuOpen ? <X size={24} style={{ color: '#1a1a2e' }} /> : <Menu size={24} style={{ color: '#1a1a2e' }} />}
+              {mobileMenuOpen ? <X size={24} style={{ color: '#000000' }} /> : <Menu size={24} style={{ color: '#000000' }} />}
             </button>
           </div>
         </div>
@@ -50,7 +50,7 @@ export default function LandingPage() {
               <button
                 onClick={() => router.push('/auth/login')}
                 className="px-4 py-2 rounded-lg text-sm font-medium text-center"
-                style={{ backgroundColor: '#FFA500', color: '#1a1a2e' }}
+                style={{ backgroundColor: '#FF0000', color: '#000000' }}
               >
                 Sign In
               </button>
@@ -64,9 +64,9 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6" style={{ color: '#1a1a2e', lineHeight: 1.1 }}>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6" style={{ color: '#000000', lineHeight: 1.1 }}>
                 Find Shifts.
-                <span style={{ color: '#FFA500' }}> Get Paid.</span>
+                <span style={{ color: '#FF0000' }}> Get Paid.</span>
               </h1>
               <p className="text-base sm:text-lg mb-6 sm:mb-8" style={{ color: '#666', lineHeight: 1.6 }}>
                 The marketplace for hospitality staff in Kenya. Find shifts at top venues, track your earnings, and build your professional profile — all from your phone.
@@ -75,14 +75,14 @@ export default function LandingPage() {
                 <button
                   onClick={() => router.push('/auth/signup')}
                   className="px-5 py-4 sm:px-6 sm:py-3 rounded-lg font-medium flex items-center justify-center gap-2 text-base sm:text-sm"
-                  style={{ backgroundColor: '#FFA500', color: '#1a1a2e', minHeight: '48px' }}
+                  style={{ backgroundColor: '#FF0000', color: '#000000', minHeight: '48px' }}
                 >
                   Join as Staff <ArrowRight size={18} />
                 </button>
                 <button
                   onClick={() => router.push('/auth/login')}
                   className="px-5 py-4 sm:px-6 sm:py-3 rounded-lg font-medium flex items-center justify-center gap-2 text-base sm:text-sm"
-                  style={{ backgroundColor: '#ffffff', color: '#1a1a2e', border: '1px solid #e5e5e5', minHeight: '48px' }}
+                  style={{ backgroundColor: '#ffffff', color: '#000000', border: '1px solid #e5e5e5', minHeight: '48px' }}
                 >
                   Sign In
                 </button>
@@ -94,7 +94,7 @@ export default function LandingPage() {
             <div className="order-first lg:order-last">
               <div className="relative flex gap-4 items-end justify-center">
                 {/* Amber glow */}
-                <div className="absolute inset-0" style={{ backgroundColor: '#FFA500', opacity: 0.08, filter: 'blur(48px)', borderRadius: '2rem' }} />
+                <div className="absolute inset-0" style={{ backgroundColor: '#FF0000', opacity: 0.08, filter: 'blur(48px)', borderRadius: '2rem' }} />
                 {/* Man image */}
                 <div style={{
                   position: 'relative', zIndex: 1, flex: '0 0 auto',
@@ -137,7 +137,7 @@ export default function LandingPage() {
       <section id="how-it-works" className="py-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#ffffff' }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#1a1a2e' }}>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#000000' }}>
               How Tabeza Crew works
             </h2>
             <p className="text-base sm:text-lg" style={{ color: '#666' }}>
@@ -147,19 +147,19 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             <StepCard
               step="1"
-              icon={<Briefcase size={32} style={{ color: '#FFA500' }} />}
+              icon={<Briefcase size={32} style={{ color: '#FF0000' }} />}
               title="Create Your Profile"
               description="Sign up and build your professional profile. Add your skills, experience, and availability."
             />
             <StepCard
               step="2"
-              icon={<MapPin size={32} style={{ color: '#FFA500' }} />}
+              icon={<MapPin size={32} style={{ color: '#FF0000' }} />}
               title="Find Shifts"
               description="Browse open shifts at venues near you. Apply directly or wait for venue invitations."
             />
             <StepCard
               step="3"
-              icon={<DollarSign size={32} style={{ color: '#FFA500' }} />}
+              icon={<DollarSign size={32} style={{ color: '#FF0000' }} />}
               title="Work & Get Paid"
               description="Clock in, work your shift, and get paid via M-Pesa. Track all your earnings in one place."
             />
@@ -171,7 +171,7 @@ export default function LandingPage() {
       <section id="features" className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#1a1a2e' }}>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#000000' }}>
               Features built for staff
             </h2>
             <p className="text-base sm:text-lg" style={{ color: '#666' }}>
@@ -180,32 +180,32 @@ export default function LandingPage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             <FeatureCard
-              icon={<MapPin size={32} style={{ color: '#FFA500' }} />}
+              icon={<MapPin size={32} style={{ color: '#FF0000' }} />}
               title="Job Marketplace"
               description="Browse open shifts at venues across Kenya. Filter by location, pay rate, and schedule."
             />
             <FeatureCard
-              icon={<Calendar size={32} style={{ color: '#FFA500' }} />}
+              icon={<Calendar size={32} style={{ color: '#FF0000' }} />}
               title="Availability Calendar"
               description="Set your weekly availability and get matched with shifts that fit your schedule."
             />
             <FeatureCard
-              icon={<Clock size={32} style={{ color: '#FFA500' }} />}
+              icon={<Clock size={32} style={{ color: '#FF0000' }} />}
               title="Shift Tracking"
               description="Clock in and out with one tap. Track your hours and breaks automatically."
             />
             <FeatureCard
-              icon={<DollarSign size={32} style={{ color: '#FFA500' }} />}
+              icon={<DollarSign size={32} style={{ color: '#FF0000' }} />}
               title="Earnings Dashboard"
               description="See your total earnings, tips, and payment history. Know exactly what you've made."
             />
             <FeatureCard
-              icon={<Star size={32} style={{ color: '#FFA500' }} />}
+              icon={<Star size={32} style={{ color: '#FF0000' }} />}
               title="Performance Ratings"
               description="Build your reputation with ratings from venue managers. Higher ratings = more opportunities."
             />
             <FeatureCard
-              icon={<Shield size={32} style={{ color: '#FFA500' }} />}
+              icon={<Shield size={32} style={{ color: '#FF0000' }} />}
               title="Secure Payments"
               description="Get paid directly to your M-Pesa account. No delays, no hassles, guaranteed payments."
             />
@@ -217,7 +217,7 @@ export default function LandingPage() {
       <section id="earnings" className="py-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#ffffff' }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#1a1a2e' }}>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#000000' }}>
               Maximize your earnings
             </h2>
             <p className="text-base sm:text-lg" style={{ color: '#666' }}>
@@ -245,9 +245,9 @@ export default function LandingPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: 'rgba(255,165,0,0.1)' }}>
+      <section className="py-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: 'rgba(255, 0, 0,0.1)' }}>
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#1a1a2e' }}>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4" style={{ color: '#000000' }}>
             Ready to start earning?
           </h2>
           <p className="text-base sm:text-lg mb-6 sm:mb-8" style={{ color: '#666' }}>
@@ -256,7 +256,7 @@ export default function LandingPage() {
           <button
             onClick={() => router.push('/auth/signup')}
             className="px-6 sm:px-8 py-4 rounded-lg font-medium text-base sm:text-lg w-full sm:w-auto"
-            style={{ backgroundColor: '#FFA500', color: '#1a1a2e' }}
+            style={{ backgroundColor: '#FF0000', color: '#000000' }}
           >
             Create Your Profile
           </button>
@@ -267,7 +267,7 @@ export default function LandingPage() {
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold mb-3" style={{ color: '#1a1a2e' }}>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-3" style={{ color: '#000000' }}>
               Frequently asked questions
             </h2>
             <p className="text-base" style={{ color: '#666' }}>
@@ -277,7 +277,7 @@ export default function LandingPage() {
           <FaqAccordion items={CREW_FAQS} />
           <p className="text-center text-sm mt-8" style={{ color: '#666' }}>
             Still have questions?{' '}
-            <a href="mailto:support@tabeza.co.ke" style={{ color: '#FFA500', fontWeight: 600 }}>
+            <a href="mailto:support@tabeza.co.ke" style={{ color: '#FF0000', fontWeight: 600 }}>
               support@tabeza.co.ke
             </a>
           </p>
@@ -290,17 +290,17 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FFA500' }}>
-                  <Briefcase size={24} style={{ color: '#1a1a2e' }} />
+                <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#FF0000' }}>
+                  <Briefcase size={24} style={{ color: '#000000' }} />
                 </div>
-                <span className="font-semibold" style={{ color: '#1a1a2e' }}>Crew</span>
+                <span className="font-semibold" style={{ color: '#000000' }}>Crew</span>
               </div>
               <p className="text-sm" style={{ color: '#666' }}>
                 The marketplace for hospitality staff in Kenya.
               </p>
             </div>
             <div>
-              <h4 className="font-semibold mb-4" style={{ color: '#1a1a2e' }}>Product</h4>
+              <h4 className="font-semibold mb-4" style={{ color: '#000000' }}>Product</h4>
               <ul className="space-y-2 text-sm" style={{ color: '#666' }}>
                 <li><a href="#how-it-works" className="hover:text-black transition-colors">How it works</a></li>
                 <li><a href="#features" className="hover:text-black transition-colors">Features</a></li>
@@ -309,14 +309,14 @@ export default function LandingPage() {
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold mb-4" style={{ color: '#1a1a2e' }}>Company</h4>
+              <h4 className="font-semibold mb-4" style={{ color: '#000000' }}>Company</h4>
               <ul className="space-y-2 text-sm" style={{ color: '#666' }}>
                 <li><a href="#" className="hover:text-black transition-colors">About</a></li>
                 <li><a href="/waiter/me/privacy" className="hover:text-black transition-colors">Privacy</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold mb-4" style={{ color: '#1a1a2e' }}>Contact</h4>
+              <h4 className="font-semibold mb-4" style={{ color: '#000000' }}>Contact</h4>
               <ul className="space-y-2 text-sm" style={{ color: '#666' }}>
                 <li><a href="mailto:hello@tabeza.co.ke" className="hover:text-black transition-colors">hello@tabeza.co.ke</a></li>
                 <li>Nairobi, Kenya</li>
@@ -380,9 +380,9 @@ function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
         <div
           key={i}
           style={{
-            border: `1px solid ${open === i ? 'rgba(255,165,0,0.4)' : '#e5e5e5'}`,
+            border: `1px solid ${open === i ? 'rgba(255, 0, 0,0.4)' : '#e5e5e5'}`,
             borderRadius: '0.75rem',
-            backgroundColor: open === i ? 'rgba(255,165,0,0.05)' : '#ffffff',
+            backgroundColor: open === i ? 'rgba(255, 0, 0,0.05)' : '#ffffff',
             overflow: 'hidden',
             transition: 'border-color 0.15s, background-color 0.15s',
           }}
@@ -402,16 +402,16 @@ function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
               gap: '1rem',
             }}
           >
-            <span style={{ fontSize: '0.9375rem', fontWeight: 600, color: '#1a1a2e', lineHeight: 1.4 }}>
+            <span style={{ fontSize: '0.9375rem', fontWeight: 600, color: '#000000', lineHeight: 1.4 }}>
               {item.q}
             </span>
             <span style={{
               flexShrink: 0,
               width: 22, height: 22,
               borderRadius: '50%',
-              border: '1.5px solid #FFA500',
+              border: '1.5px solid #FF0000',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
-              color: '#FFA500',
+              color: '#FF0000',
               fontSize: '1rem',
               lineHeight: 1,
               transition: 'transform 0.2s',
@@ -437,7 +437,7 @@ function FeatureCard({ icon, title, description }: { icon: React.ReactNode; titl
   return (
     <div className="p-6 rounded-xl" style={{ backgroundColor: '#ffffff', border: '1px solid #e5e5e5' }}>
       <div className="mb-4">{icon}</div>
-      <h3 className="text-lg font-semibold mb-2" style={{ color: '#1a1a2e' }}>{title}</h3>
+      <h3 className="text-lg font-semibold mb-2" style={{ color: '#000000' }}>{title}</h3>
       <p className="text-sm" style={{ color: '#666' }}>{description}</p>
     </div>
   );
@@ -448,11 +448,11 @@ function StepCard({ step, icon, title, description }: { step: string; icon: Reac
     <div className="text-center">
       <div
         className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
-        style={{ backgroundColor: '#FFA500', color: '#1a1a2e' }}
+        style={{ backgroundColor: '#FF0000', color: '#000000' }}
       >
         {icon}
       </div>
-      <h3 className="text-lg font-semibold mb-2" style={{ color: '#1a1a2e' }}>{title}</h3>
+      <h3 className="text-lg font-semibold mb-2" style={{ color: '#000000' }}>{title}</h3>
       <p className="text-sm" style={{ color: '#666' }}>{description}</p>
     </div>
   );
@@ -461,8 +461,8 @@ function StepCard({ step, icon, title, description }: { step: string; icon: Reac
 function EarningsCard({ title, amount, description }: { title: string; amount: string; description: string }) {
   return (
     <div className="p-6 rounded-xl text-center" style={{ backgroundColor: '#ffffff', border: '1px solid #e5e5e5' }}>
-      <div className="text-3xl font-bold mb-2" style={{ color: '#FFA500' }}>{amount}</div>
-      <h3 className="text-lg font-semibold mb-2" style={{ color: '#1a1a2e' }}>{title}</h3>
+      <div className="text-3xl font-bold mb-2" style={{ color: '#FF0000' }}>{amount}</div>
+      <h3 className="text-lg font-semibold mb-2" style={{ color: '#000000' }}>{title}</h3>
       <p className="text-sm" style={{ color: '#666' }}>{description}</p>
     </div>
   );

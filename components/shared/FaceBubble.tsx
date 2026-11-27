@@ -68,7 +68,7 @@ export function FaceBubble({
             justifyContent: 'center',
             fontSize: size === 'sm' ? '0.75rem' : size === 'lg' || size === 'xl' ? '1.125rem' : '0.875rem',
             fontWeight: 700,
-            color: '#1a1a2e',
+            color: '#000000',
           }}
         >
           {initials}
