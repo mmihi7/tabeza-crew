@@ -79,7 +79,7 @@ function ChooseAppInner() {
 
       // They already have a crew profile — send them to the crew app.
       if (data.roles.some((r: UserRole) => r.type === 'crew')) {
-        router.replace('/waiter')
+        router.replace('/start')
         return
       }
 
@@ -87,7 +87,7 @@ function ChooseAppInner() {
 
       // No other app to pivot to — the callback already created a crew profile.
       if (otherRoles.length === 0) {
-        router.replace('/waiter')
+        router.replace('/start')
         return
       }
 
@@ -119,7 +119,7 @@ function ChooseAppInner() {
     } catch (err) {
       console.error('[choose-app] Failed to create crew_members record:', err)
     }
-    router.push('/waiter')
+    router.push('/start')
   }
 
   function goTo(dest: string, key: string) {

@@ -14,7 +14,7 @@ import { supabase } from '@/lib/supabase'
  *
  * After the session is established:
  *  - Teams up with /api/staff/create so Google signups get a crew_members row
- *  - Routes by multi-role (role picker) or the `next` param (default /waiter)
+ *  - Routes by multi-role (role picker) or the `next` param (default /start)
  */
 
 function CallbackSpinner() {
@@ -74,7 +74,7 @@ function AuthCallbackInner() {
           }
         }
       } catch (err) {
-        // Non-fatal — fall through to default (auto-create + /waiter)
+        // Non-fatal — fall through to default (auto-create + /start)
         console.warn('[auth/callback] Roles check failed — defaulting to crew creation:', err)
       }
 
@@ -122,7 +122,7 @@ function AuthCallbackInner() {
           }
         }
         const ok = await ensureSession()
-        if (ok) router.replace(searchParams.get('next') ?? '/waiter')
+        if (ok) router.replace(searchParams.get('next') ?? '/start')
         return
       }
 
@@ -135,7 +135,7 @@ function AuthCallbackInner() {
           type: type as 'signup' | 'recovery',
         })
         if (!error) {
-          const destination = type === 'recovery' ? '/auth/reset-password' : (searchParams.get('next') ?? '/waiter')
+          const destination = type === 'recovery' ? '/auth/reset-password' : (searchParams.get('next') ?? '/start')
           router.replace(destination)
         } else {
           console.error('[auth/callback] OTP verify error:', error.message)
@@ -156,7 +156,7 @@ function AuthCallbackInner() {
         })
         if (!error) {
           const ok = await ensureSession()
-          if (ok) router.replace(searchParams.get('next') ?? '/waiter')
+          if (ok) router.replace(searchParams.get('next') ?? '/start')
         } else {
           console.error('[auth/callback] setSession error:', error.message)
           router.replace('/auth/login?error=callback_failed')

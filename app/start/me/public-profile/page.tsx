@@ -364,7 +364,7 @@ export default function PublicProfilePreviewPage() {
               </div>
               {realCredentials.length === 0 && (
                 <button
-                  onClick={() => router.push('/waiter/me')}
+                  onClick={() => router.push('/start/me')}
                   style={{
                     fontSize: '0.65rem',
                     fontWeight: 600,
@@ -429,7 +429,7 @@ export default function PublicProfilePreviewPage() {
               </div>
               {realSkills.length === 0 && (
                 <button
-                  onClick={() => router.push('/waiter/me')}
+                  onClick={() => router.push('/start/me')}
                   style={{
                     fontSize: '0.65rem',
                     fontWeight: 600,
@@ -480,7 +480,7 @@ export default function PublicProfilePreviewPage() {
         <div style={{ marginTop: '1.5rem', textAlign: 'center' }}>
           <p style={{ fontSize: '0.65rem', color: 'var(--text-tertiary)' }}>
             This is a preview. Update your profile from the <button
-              onClick={() => router.push('/waiter/me')}
+              onClick={() => router.push('/start/me')}
               style={{
                 background: 'none',
                 border: 'none',

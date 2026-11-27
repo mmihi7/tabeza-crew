@@ -12,13 +12,13 @@ export default function InstallPage() {
   async function handleInstall() {
     if (installState === 'prompted') {
       const accepted = await triggerInstall()
-      if (accepted) router.push('/waiter')
+      if (accepted) router.push('/start')
     }
   }
 
   if (installState === 'installed') {
     // Already a PWA — skip straight to app
-    router.replace('/waiter')
+    router.replace('/start')
     return null
   }
 
@@ -119,7 +119,7 @@ export default function InstallPage() {
       <button
         className="btn-ghost"
         style={{ minWidth: 200 }}
-        onClick={() => router.push('/waiter')}
+        onClick={() => router.push('/start')}
       >
         Continue in browser
       </button>

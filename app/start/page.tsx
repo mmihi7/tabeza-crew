@@ -382,12 +382,12 @@ export default function HomePage() {
           const activeShiftId = shift.id
           const confirmed = localStorage.getItem(`${CHECKIN_STORAGE_KEY}-${activeShiftId}`)
           if (confirmed) {
-            router.replace('/waiter/tabs')
+            router.replace('/start/tabs')
           } else if (shift.checkedInAt) {
             localStorage.setItem(`${CHECKIN_STORAGE_KEY}-${activeShiftId}`, 'true')
-            router.replace('/waiter/tabs')
+            router.replace('/start/tabs')
           } else {
-            router.replace('/waiter/checkin')
+            router.replace('/start/checkin')
           }
           return
         }
@@ -582,7 +582,7 @@ style={{
 
           {/* Camera button for photo upload */}
           <button
-            onClick={() => router.push('/waiter/me/photos')}
+            onClick={() => router.push('/start/me/photos')}
             style={{
               position: 'absolute',
               top: '0.875rem',
@@ -639,7 +639,7 @@ style={{
                   border: '2px solid var(--amber)',
                   background: 'rgba(255, 0, 0,0.06)',
                 }}
-                onClick={() => router.push('/waiter/me/photos')}
+                onClick={() => router.push('/start/me/photos')}
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                   <div style={{
@@ -752,7 +752,7 @@ style={{
                   🎯 Pending Request
                 </h2>
                 <button
-                  onClick={() => router.push('/waiter/jobs?tab=requests')}
+                  onClick={() => router.push('/start/jobs?tab=requests')}
                   style={{
                     fontSize: '0.7rem',
                     color: 'var(--text-tertiary)',
@@ -772,7 +772,7 @@ style={{
                   border: '1px solid rgba(255, 0, 0,0.2)',
                   cursor: 'pointer',
                 }}
-                onClick={() => router.push('/waiter/jobs?tab=requests')}
+                onClick={() => router.push('/start/jobs?tab=requests')}
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                   <div style={{
@@ -868,7 +868,7 @@ style={{
                 💼 Openings
               </h2>
               <button
-                onClick={() => router.push('/waiter/jobs')}
+                onClick={() => router.push('/start/jobs')}
                 style={{
                   fontSize: '0.7rem',
                   color: 'var(--text-tertiary)',
@@ -898,7 +898,7 @@ style={{
                       cursor: 'pointer',
                       background: 'var(--background-secondary)',
                     }}
-                    onClick={() => router.push(`/waiter/jobs?posting=${posting.id}`)}
+                    onClick={() => router.push(`/start/jobs?posting=${posting.id}`)}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                       <div style={{
@@ -949,7 +949,7 @@ style={{
               background: 'var(--background-secondary)',
               border: '1px solid var(--border-default)',
             }}
-            onClick={() => router.push('/waiter/jobs')}
+            onClick={() => router.push('/start/jobs')}
           >
             <Briefcase size={16} />
             Browse all job openings
@@ -1112,7 +1112,7 @@ style={{
           </div>
 
           <button
-            onClick={() => router.push('/waiter/me/photos')}
+            onClick={() => router.push('/start/me/photos')}
             style={{
               position: 'absolute',
               top: '0.875rem',
@@ -1168,12 +1168,12 @@ style={{
           />
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.625rem', marginBottom: '0.75rem' }}>
             {openTabs.map(tab => (
-              <TableCard key={tab.id} tab={tab} onTap={() => router.push(`/waiter/tabs/${tab.id}`)} />
+              <TableCard key={tab.id} tab={tab} onTap={() => router.push(`/start/tabs/${tab.id}`)} />
             ))}
           </div>
           {openTabs.length > 0 && (
             <button
-              onClick={() => router.push('/waiter/tabs')}
+              onClick={() => router.push('/start/tabs')}
               style={{
                 width: '100%', padding: '0.625rem',
                 background: 'rgba(255,255,255,0.06)', border: '1px solid var(--border)',

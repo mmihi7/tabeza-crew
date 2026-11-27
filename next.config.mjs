@@ -31,6 +31,18 @@ const nextConfig = {
     ]
   },
   transpilePackages: ['@tabeza/schedule'],
+  // Backwards compatibility: the waiter routes were renamed from /waiter to
+  // /start. Existing push-notification action URLs and old installed-PWA deep
+  // links still point at /waiter, so rewrite them onto /start permanently.
+  async redirects() {
+    return [
+      {
+        source: '/waiter/:path*',
+        destination: '/start/:path*',
+        permanent: true,
+      },
+    ];
+  },
 }
 
 export default nextConfig

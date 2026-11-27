@@ -176,7 +176,7 @@ export default function SignupPage() {
       email: identifier,
       password: form.password,
       options: {
-        emailRedirectTo: `${getAppUrl()}/auth/callback?next=/waiter`,
+        emailRedirectTo: `${getAppUrl()}/auth/callback?next=/start`,
         data: {
           display_name: publicDisplayName,
           full_name: form.fullName,
@@ -816,11 +816,11 @@ export default function SignupPage() {
               </p>
             </div>
             <button className="btn-primary" style={{ width: '100%', marginBottom: '0.625rem' }}
-              onClick={() => router.push('/waiter')}>
+              onClick={() => router.push('/start')}>
               Go to Dashboard
             </button>
             <button className="btn-ghost" style={{ width: '100%' }}
-              onClick={() => router.push('/waiter')}>
+              onClick={() => router.push('/start')}>
               Skip for now
             </button>
           </div>

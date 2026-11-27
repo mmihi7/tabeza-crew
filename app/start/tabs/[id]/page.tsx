@@ -206,7 +206,7 @@ export default function TabDetailPage() {
         )}
 
         {/* Back button */}
-        <button onClick={() => router.push('/waiter/tabs')} style={{
+        <button onClick={() => router.push('/start/tabs')} style={{
           width: '100%', marginTop: '1.5rem', padding: '0.75rem',
           background: 'rgba(255,255,255,0.06)', border: '1px solid var(--border)',
           borderRadius: '0.75rem', fontSize: '0.85rem', fontWeight: 600,

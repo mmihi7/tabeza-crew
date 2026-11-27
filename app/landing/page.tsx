@@ -312,7 +312,7 @@ export default function LandingPage() {
               <h4 className="font-semibold mb-4" style={{ color: '#000000' }}>Company</h4>
               <ul className="space-y-2 text-sm" style={{ color: '#666' }}>
                 <li><a href="#" className="hover:text-black transition-colors">About</a></li>
-                <li><a href="/waiter/me/privacy" className="hover:text-black transition-colors">Privacy</a></li>
+                <li><a href="/start/me/privacy" className="hover:text-black transition-colors">Privacy</a></li>
               </ul>
             </div>
             <div>

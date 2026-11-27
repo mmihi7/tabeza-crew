@@ -57,9 +57,9 @@ function SelectRoleInner() {
       const data = await res.json()
 
       if (data.roles.length <= 1) {
-        const dest = data.roles[0]?.url ?? '/waiter'
+        const dest = data.roles[0]?.url ?? '/start'
         if (isSelfApp(dest)) {
-          router.replace(dest.startsWith('http') ? '/waiter' : dest)
+          router.replace(dest.startsWith('http') ? '/start' : dest)
         } else {
           window.location.href = dest
         }
@@ -76,7 +76,7 @@ function SelectRoleInner() {
   function handlePick(role: UserRole) {
     setNavigating(role.type)
     if (isSelfApp(role.url)) {
-      router.push(role.url.startsWith('http') ? '/waiter' : role.url)
+      router.push(role.url.startsWith('http') ? '/start' : role.url)
     } else {
       window.location.href = role.url
     }

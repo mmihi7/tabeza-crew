@@ -1,7 +1,7 @@
 // GET /api/venues/[id]
 // Crew-facing public venue intelligence: business facts + menu preview +
 // aggregated crew reputation (a single overall rating). No auth required —
-// a waitress/waiter can read venue reputation before taking a shift.
+// a waitress/start can read venue reputation before taking a shift.
 import { NextRequest, NextResponse } from 'next/server'
 import { createServiceRoleClient } from '@/lib/supabase'
 

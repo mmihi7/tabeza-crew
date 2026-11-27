@@ -21,8 +21,8 @@ export default function WaiterLayout({ children }: { children: React.ReactNode }
   const [checkinLoading, setCheckinLoading] = useState(false)
   const urgencyDismissed = useRef<string | null>(null)
 
-  const isOnTabsPage = pathname.startsWith('/waiter/tabs')
-  const isOnCheckinPage = pathname.startsWith('/waiter/checkin')
+  const isOnTabsPage = pathname.startsWith('/start/tabs')
+  const isOnCheckinPage = pathname.startsWith('/start/checkin')
 
   // Load crew member ID + check for already-active shift on mount
   useEffect(() => {
@@ -51,9 +51,9 @@ export default function WaiterLayout({ children }: { children: React.ReactNode }
           const confirmed = localStorage.getItem(`${STORAGE_KEY}-${shift.id}`)
           if (confirmed || shift.checked_in_at) {
             if (!confirmed) localStorage.setItem(`${STORAGE_KEY}-${shift.id}`, 'true')
-            router.replace('/waiter/tabs')
+            router.replace('/start/tabs')
           } else {
-            router.replace('/waiter/checkin')
+            router.replace('/start/checkin')
           }
         }
       })
@@ -133,7 +133,7 @@ export default function WaiterLayout({ children }: { children: React.ReactNode }
       })
       if (res.ok) {
         setUrgencyShift(null)
-        router.replace('/waiter/checkin')
+        router.replace('/start/checkin')
       }
     } catch {} finally {
       setCheckinLoading(false)
@@ -165,7 +165,7 @@ export default function WaiterLayout({ children }: { children: React.ReactNode }
       if (newStatus === 'active' && shiftId) {
         if (!isOnCheckinPage && !isOnTabsPage) {
           const confirmed = localStorage.getItem(`${STORAGE_KEY}-${shiftId}`)
-          router.replace(confirmed ? '/waiter/tabs' : '/waiter/checkin')
+          router.replace(confirmed ? '/start/tabs' : '/start/checkin')
         }
       }
     })
@@ -295,7 +295,7 @@ export default function WaiterLayout({ children }: { children: React.ReactNode }
           <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--ink)' }}>
             On shift at {activeShift?.bar?.name || 'venue'}
           </span>
-          <button onClick={() => router.push('/waiter/tabs')} style={{
+          <button onClick={() => router.push('/start/tabs')} style={{
             padding: '0.3rem 0.75rem', borderRadius: '0.5rem',
             background: 'var(--ink)', border: 'none', color: 'var(--cream)',
             fontSize: '0.75rem', fontWeight: 600, cursor: 'pointer',

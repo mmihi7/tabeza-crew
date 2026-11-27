@@ -458,7 +458,7 @@ export default function MePage() {
               {isVisible ? '✓ Visible' : isEligible ? '✕ Hidden' : '✕ Not eligible'}
             </span>
             <Link
-              href="/waiter/me/photos"
+              href="/start/me/photos"
               style={{
                 fontSize: '0.7rem',
                 color: 'var(--amber)',
@@ -474,7 +474,7 @@ export default function MePage() {
           </div>
         </div>
         <Link
-          href="/waiter/me/public-profile"
+          href="/start/me/public-profile"
           style={{
             display: 'flex',
             alignItems: 'center',
@@ -522,7 +522,7 @@ export default function MePage() {
             </div>
           </div>
           <button
-            onClick={() => router.push('/waiter/me/photos')}
+            onClick={() => router.push('/start/me/photos')}
             style={{
               fontSize: '0.7rem',
               fontWeight: 600,
@@ -1052,9 +1052,9 @@ export default function MePage() {
       <PWAAppControl />
       <div className="card" style={{ padding: 0, overflow: 'hidden', marginBottom: '1.5rem', background: 'var(--background-secondary)' }}>
         {[
-          { icon: Camera,     label: 'Edit Photos & Profile', href: '/waiter/me/photos'  },
-          { icon: Bell,       label: 'Notification Settings', href: '/waiter/notifications' },
-          { icon: Shield,     label: 'Privacy & Marketplace', href: '/waiter/me/privacy'  },
+          { icon: Camera,     label: 'Edit Photos & Profile', href: '/start/me/photos'  },
+          { icon: Bell,       label: 'Notification Settings', href: '/start/notifications' },
+          { icon: Shield,     label: 'Privacy & Marketplace', href: '/start/me/privacy'  },
           { icon: LogOut,     label: 'Log Out',              href: '#' },
         ].map(({ icon: Icon, label, href }, i, arr) => {
           if (label === 'Log Out') {

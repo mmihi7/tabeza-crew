@@ -464,7 +464,7 @@ export default function NotificationsPage() {
                         {/* Fallback: no relatedEntityId — navigate to Jobs > Requests */}
                         {isHireRequest && !alreadyActed && !relatedEntityId && (
                           <button
-                            onClick={(e) => { e.stopPropagation(); markRead(n.id); router.push('/waiter/jobs') }}
+                            onClick={(e) => { e.stopPropagation(); markRead(n.id); router.push('/start/jobs') }}
                             style={{
                               width: '100%', padding: '0.5rem 0.75rem', borderRadius: '0.5rem',
                               fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer',
@@ -478,7 +478,7 @@ export default function NotificationsPage() {
                         {/* Already read + not yet acted: show link to Jobs */}
                         {isHireRequest && !alreadyActed && isRead && !isPending && (
                           <button
-                            onClick={(e) => { e.stopPropagation(); router.push('/waiter/jobs') }}
+                            onClick={(e) => { e.stopPropagation(); router.push('/start/jobs') }}
                             style={{
                               marginTop: '0.5rem', padding: '0.375rem 0.75rem', borderRadius: '0.5rem',
                               fontSize: '0.75rem', fontWeight: 600, cursor: 'pointer',

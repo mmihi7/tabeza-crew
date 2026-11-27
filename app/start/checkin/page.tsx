@@ -27,19 +27,19 @@ export default function CheckinPage() {
 
       const activeShift = data.activeShifts?.[0]
       if (!activeShift) {
-        router.replace('/waiter')
+        router.replace('/start')
         return
       }
 
       const confirmed = localStorage.getItem(`${STORAGE_KEY}-${activeShift.id}`)
       if (confirmed) {
-        router.replace('/waiter/tabs')
+        router.replace('/start/tabs')
         return
       }
 
       setShift(activeShift)
     } catch {
-      router.replace('/waiter')
+      router.replace('/start')
     } finally {
       setLoading(false)
     }
@@ -53,11 +53,11 @@ export default function CheckinPage() {
   function handleConfirm() {
     if (!shift?.id) return
     localStorage.setItem(`${STORAGE_KEY}-${shift.id}`, 'true')
-    router.replace('/waiter/tabs')
+    router.replace('/start/tabs')
   }
 
   function handleBack() {
-    router.replace('/waiter')
+    router.replace('/start')
   }
 
   if (loading) {

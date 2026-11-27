@@ -35,7 +35,7 @@ export default function AssignedTabsPage() {
     try {
       const session = getSession()
       const accessToken = session?.access_token
-      if (!accessToken) { router.replace('/waiter'); return }
+      if (!accessToken) { router.replace('/start'); return }
 
       const shiftRes = await fetch('/api/shifts', {
         headers: { Authorization: `Bearer ${accessToken}` },
@@ -44,13 +44,13 @@ export default function AssignedTabsPage() {
 
       const activeShift = shiftData.activeShifts?.[0]
       if (!activeShift) {
-        router.replace('/waiter')
+        router.replace('/start')
         return
       }
 
       const confirmed = localStorage.getItem(`${STORAGE_KEY}-${activeShift.id}`)
       if (!confirmed) {
-        router.replace('/waiter/checkin')
+        router.replace('/start/checkin')
         return
       }
 
@@ -63,7 +63,7 @@ export default function AssignedTabsPage() {
       const tabsData = await tabsRes.json()
       setTabs(tabsData.tabs || [])
     } catch {
-      router.replace('/waiter')
+      router.replace('/start')
     } finally {
       setLoading(false)
     }
@@ -108,7 +108,7 @@ export default function AssignedTabsPage() {
         })
         const data = await res.json()
         const active = data.activeShifts?.[0]
-        if (!active) { router.replace('/waiter'); return }
+        if (!active) { router.replace('/start'); return }
         setShiftState(active.status)
         setShift(active)
       } catch {}
@@ -201,7 +201,7 @@ export default function AssignedTabsPage() {
             maxWidth: 480, margin: '0 auto',
             display: 'flex', alignItems: 'center', gap: '0.75rem',
           }}>
-            <button onClick={() => router.push('/waiter')} style={{
+            <button onClick={() => router.push('/start')} style={{
               width: 36, height: 36, borderRadius: '0.5rem',
               background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.12)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -298,7 +298,7 @@ export default function AssignedTabsPage() {
               {tabs.map(tab => (
                 <button
                   key={tab.id}
-                  onClick={() => router.push(`/waiter/tabs/${tab.tabId}`)}
+                  onClick={() => router.push(`/start/tabs/${tab.tabId}`)}
                   style={{
                     display: 'flex', alignItems: 'center', gap: '0.875rem',
                     padding: '1rem', textAlign: 'left', cursor: 'pointer',

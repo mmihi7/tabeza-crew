@@ -12,10 +12,10 @@ export function BottomTabNav() {
   const { flags } = usePlatformSettings()
 
   const tabs = [
-    { id: 'home',    label: 'Home',    href: '/waiter',         icon: Home,     badge: notifications },
-    ...(flags.crew_marketplace_enabled ? [{ id: 'jobs', label: 'Jobs', href: '/waiter/jobs', icon: Briefcase, badge: hireRequests }] : []),
-    { id: 'history', label: 'History', href: '/waiter/history', icon: History,  badge: 0 },
-    { id: 'me',      label: 'Me',      href: '/waiter/me',      icon: User,     badge: 0 },
+    { id: 'home',    label: 'Home',    href: '/start',         icon: Home,     badge: notifications },
+    ...(flags.crew_marketplace_enabled ? [{ id: 'jobs', label: 'Jobs', href: '/start/jobs', icon: Briefcase, badge: hireRequests }] : []),
+    { id: 'history', label: 'History', href: '/start/history', icon: History,  badge: 0 },
+    { id: 'me',      label: 'Me',      href: '/start/me',      icon: User,     badge: 0 },
   ]
 
   return (

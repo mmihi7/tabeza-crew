@@ -49,17 +49,17 @@ Crew alerts use the ecosystem's ONE push pipeline: **DB trigger → `crew_notifi
 
 | Route | Purpose |
 |-------|---------|
-| `/` | Redirects to `/waiter` |
+| `/` | Redirects to `/start` |
 | `/auth/login` | Sign in |
 | `/auth/signup` | 3-step account creation |
 | `/install` | Add-to-homescreen guide |
-| `/waiter` | Home — shift dashboard (active tables, stats, checkout) |
-| `/waiter/jobs` | Jobs — hire requests + open shift postings |
-| `/waiter/history` | History — shifts / tips / orders sub-tabs |
-| `/waiter/me` | Me — profile, stats, badge tier |
-| `/waiter/me/photos` | Photo management (face / half-body / full-body) |
-| `/waiter/me/availability` | Weekly availability calendar + date overrides |
-| `/waiter/me/privacy` | Marketplace visibility + location preferences |
+| `/start` | Home — shift dashboard (active tables, stats, checkout) |
+| `/start/jobs` | Jobs — hire requests + open shift postings |
+| `/start/history` | History — shifts / tips / orders sub-tabs |
+| `/start/me` | Me — profile, stats, badge tier |
+| `/start/me/photos` | Photo management (face / half-body / full-body) |
+| `/start/me/availability` | Weekly availability calendar + date overrides |
+| `/start/me/privacy` | Marketplace visibility + location preferences |
 
 ---
 

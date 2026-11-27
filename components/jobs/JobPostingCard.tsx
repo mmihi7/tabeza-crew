@@ -20,7 +20,7 @@ export function JobPostingCard({ posting, onApply, applied = false, accepted = f
         <div>
           <div style={{ fontSize: '0.9rem', fontWeight: 700, color: 'var(--text-primary)' }}>
             {posting.bar_id ? (
-              <Link href={`/waiter/venues/${posting.bar_id}`} style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'var(--border-default)' }}>
+              <Link href={`/start/venues/${posting.bar_id}`} style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'var(--border-default)' }}>
                 {posting.barName}
               </Link>
             ) : (

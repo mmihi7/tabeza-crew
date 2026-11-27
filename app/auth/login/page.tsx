@@ -56,7 +56,7 @@ function LoginInner() {
     if (callbackError === 'unknown_callback')  setError('Something went wrong. Please try again.')
   }, [searchParams])
 
-  const nextPath = searchParams.get('next') ?? '/waiter'
+  const nextPath = searchParams.get('next') ?? '/start'
 
   // ── Email / password sign in ────────────────────────────────────────────
   async function handleEmailSignIn(e: React.FormEvent) {

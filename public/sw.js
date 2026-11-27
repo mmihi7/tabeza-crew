@@ -145,7 +145,7 @@ self.addEventListener('push', (event) => {
         icon:    data.icon    || '/icons/icon-192.png',
         badge:   data.badge   || '/icons/icon-192.png',
         tag:     data.tag     || 'tabeza-crew',
-        data:    { ...(data.data || {}), url: data.url || '/waiter' },
+        data:    { ...(data.data || {}), url: data.url || '/start' },
         actions: data.actions || [],
       })
     )
@@ -156,7 +156,7 @@ self.addEventListener('push', (event) => {
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close()
-  const url = event.notification.data?.url || '/waiter'
+  const url = event.notification.data?.url || '/start'
   event.waitUntil(
     self.clients.matchAll({ type: 'window' }).then((clients) => {
       const existing = clients.find((c) => c.url.includes(self.location.origin))

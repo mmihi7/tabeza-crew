@@ -11,7 +11,7 @@ export default function Home() {
   useEffect(() => {
     if (loading) return;
     if (user) {
-      router.replace('/waiter');
+      router.replace('/start');
     } else {
       router.replace('/landing');
     }
