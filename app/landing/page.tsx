@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
+import ChatWidget from '@/components/ChatWidget';
 import Logo from '@/components/Logo';
 import { CheckCircle, Briefcase, Clock, DollarSign, MapPin, Smartphone, Star, ArrowRight, Menu, X, Calendar, Shield } from 'lucide-react';
 
@@ -12,6 +13,7 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: '#f8f7f4' }}>
+      <ChatWidget app="crew" />
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50" style={{ backgroundColor: 'rgba(248,247,244,0.95)', backdropFilter: 'blur(10px)', borderBottom: '1px solid rgba(0,0,0,0.08)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
