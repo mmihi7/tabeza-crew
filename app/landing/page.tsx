@@ -160,7 +160,7 @@ export default function LandingPage() {
               step="3"
               icon={<DollarSign size={32} style={{ color: '#FF0000' }} />}
               title="Work & Get Paid"
-              description="Clock in, work your shift, and get paid via M-Pesa. Track all your earnings in one place."
+              description="Clock in, work your shift, and get paid. Track all your earnings in one place."
             />
           </div>
         </div>
@@ -206,7 +206,7 @@ export default function LandingPage() {
             <FeatureCard
               icon={<Shield size={32} style={{ color: '#FF0000' }} />}
               title="Secure Payments"
-              description="Get paid directly to your M-Pesa account. No delays, no hassles, guaranteed payments."
+              description="Get paid directly to your account. No delays, no hassles, guaranteed payments."
             />
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function LandingPage() {
             <EarningsCard
               title="Weekly Payouts"
               amount="Every Friday"
-              description="Direct to your M-Pesa"
+              description="Direct to your account"
             />
           </div>
         </div>
