@@ -36,6 +36,22 @@
   --shadow-lg:  0 10px 15px rgba(0, 0, 0, 0.10);
 }
 
+/* ─── Compatibility aliases ───────────────────────────────────────
+   Some crew screens (tab detail, check-in, live shift) reuse markup from the
+   venue/customer apps and reference their token names. Map them onto crew's
+   own tokens so nothing resolves to an undefined value — an undefined
+   `var()` renders as inherited (text) or transparent (background), which
+   produced unreadable / invisible sections. */
+:root {
+  --cream:   var(--text-primary);        /* primary text (venue: --cream) */
+  --muted:   var(--text-secondary);      /* muted text (venue: --muted) */
+  --muted-2: var(--text-tertiary);       /* faint text */
+  --ink:     var(--background-primary);  /* page ground (venue: --ink) */
+  --ink-2:   var(--background-secondary);/* raised surface (venue: --ink-2) */
+  --ink-3:   var(--background-secondary);
+  --border:  var(--border-default);      /* hairline border (venue: --border) */
+}
+
 /* ─── Base ────────────────────────────────────────────────────────── */
 * {
   box-sizing: border-box;

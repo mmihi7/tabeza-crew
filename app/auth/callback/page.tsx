@@ -59,8 +59,10 @@ function AuthCallbackInner() {
           const { roles } = await rolesRes.json()
           hasCrew = roles.some((r: { type: string }) => r.type === 'crew')
 
-          // Multi-role — send them to the role picker.
-          if (roles.length > 1) {
+          // Multi-role — send them to the role picker. "Venue Manager"
+          // (staff) is hidden from the picker, so it doesn't count here.
+          const visible = roles.filter((r: any) => r.picker !== false)
+          if (visible.length > 1) {
             router.replace('/select-role')
             return true
           }

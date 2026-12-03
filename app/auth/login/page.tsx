@@ -89,7 +89,10 @@ function LoginInner() {
         })
         if (rolesRes.ok) {
           const { roles } = await rolesRes.json()
-          if (roles.length > 1) {
+          // "Venue Manager" (staff) is hidden from the picker — only show it
+          // when there are 2+ pickable roles.
+          const visible = roles.filter((r: any) => r.picker !== false)
+          if (visible.length > 1) {
             router.push('/select-role')
             return
           }
