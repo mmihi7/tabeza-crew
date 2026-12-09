@@ -1,7 +1,7 @@
 {
   "name": "Tabeza Crew",
   "short_name": "Tabeza Crew",
-  "description": "The waiter app for Tabeza hospitality venues",
+  "description": "The crew app for Tabeza hospitality and events venues",
   "id": "/start",
   "start_url": "/start",
   "scope": "/",

@@ -11,7 +11,7 @@ import { Clock, MapPin } from 'lucide-react'
 
 const STORAGE_KEY = 'tabeza-shift-confirmed'
 
-export default function WaiterLayout({ children }: { children: React.ReactNode }) {
+export default function CrewLayout({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth()
   const router = useRouter()
   const pathname = usePathname()

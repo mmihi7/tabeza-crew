@@ -6,7 +6,7 @@ import PWAInstallPrompt from '@/components/PWAInstallPrompt'
 
 export const metadata: Metadata = {
   title: 'Tabeza Crew',
-  description: 'The waiter app for Tabeza hospitality venues',
+  description: 'The crew app for Tabeza hospitality and events venues',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,

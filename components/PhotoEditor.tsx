@@ -304,7 +304,7 @@ export default function PhotoEditor({ imageUrl, initialCrops, initialMode = 'bub
                   <div style={{ padding: '0.3rem 0.4rem' }}>
                     <div style={{ fontSize: '0.55rem', fontWeight: 700, color: '#fff' }}>You</div>
                     <div style={{ fontSize: '0.42rem', color: 'rgba(255,255,255,0.5)', marginTop: '0.1rem' }}>
-                      Waiter · Bartender
+                      Crew member
                     </div>
                     <div style={{ display: 'flex', gap: '0.1rem', marginTop: '0.18rem', color: 'rgba(255, 0, 0,0.9)' }}>
                       {Array.from({ length: 5 }).map((_, i) => (

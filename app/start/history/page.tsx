@@ -152,7 +152,7 @@ export default function HistoryPage() {
               {Number(avgRating) >= 4.8
                 ? `${avgRating}★ average — you\'re in the top tier. Keep it up.`
                 : Number(avgRating) >= 4.5
-                  ? `${avgRating}★ average — one more push gets you Gold Waiter.`
+                  ? `${avgRating}★ average — one more push gets you Gold.`
                   : `${avgRating}★ average — focus on getting more customer likes this month.`}
             </div>
           </div>

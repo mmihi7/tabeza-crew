@@ -169,7 +169,7 @@ function LoginInner() {
           Tabeza Crew
         </h1>
         <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
-          Sign in to your waiter account
+          Sign in to your account
         </p>
       </div>
 

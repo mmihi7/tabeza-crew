@@ -150,7 +150,7 @@ export default function AssignedTabsPage() {
         .from('tab_telegram_messages')
         .insert({
           tab_id: alertModal.tabId,
-          message: 'Waiter is on the way',
+          message: 'Help is on the way',
           initiated_by: 'system',
           status: 'acknowledged',
         })

@@ -106,7 +106,7 @@ export default function LandingPage() {
                 }}>
                   <Image
                     src="https://bkaigyrrzsqbfscyznzw.supabase.co/storage/v1/object/public/media/tabeza_crew_man.png"
-                    alt="Tabeza crew waiter"
+                    alt="Tabeza crew member"
                     fill
                     loading="lazy"
                     style={{ objectFit: 'cover', objectPosition: 'top' }}
@@ -122,7 +122,7 @@ export default function LandingPage() {
                 }}>
                   <Image
                     src="https://bkaigyrrzsqbfscyznzw.supabase.co/storage/v1/object/public/media/tabeza_crew_woman.png"
-                    alt="Tabeza crew waitress"
+                    alt="Tabeza crew member"
                     fill
                     loading="lazy"
                     style={{ objectFit: 'cover', objectPosition: 'top' }}
@@ -336,7 +336,7 @@ export default function LandingPage() {
 const CREW_FAQS = [
   {
     q: 'What is Tabeza Crew?',
-    a: 'Tabeza Crew is a shift marketplace for waiters and hospitality staff. Venues post shifts, you apply or get hired directly, and when your shift starts your phone becomes a live service terminal connected to the customers you\'re serving.',
+    a: 'Tabeza Crew is a shift marketplace for hospitality and events staff. Venues post shifts, you apply or get hired directly, and when your shift starts your phone becomes a live service terminal connected to the customers you\'re serving.',
   },
   {
     q: 'How does finding shifts work?',
