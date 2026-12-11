@@ -8,7 +8,7 @@ import { supabase } from '@/lib/supabase'
 import Logo from '@/components/Logo'
 
 interface UserRole {
-  type: 'staff' | 'crew' | 'customer' | 'tabeza'
+  type: 'staff' | 'crew' | 'customer' | 'tabeza' | 'new_crew'
   label: string
   description: string
   url: string
@@ -57,9 +57,20 @@ function SelectRoleInner() {
 
       const data = await res.json()
 
-      // "Venue Manager" (staff) is hidden from the picker — filter it out
-      // before deciding whether to show the picker.
+      // Every account is pickable now — no role is hidden from the picker.
       const visible = (data.roles ?? []).filter((r: UserRole) => r.picker !== false)
+
+      // No crew account here yet: offer to join alongside the accounts the
+      // user does have. This replaces the old /choose-app detour.
+      const hasCrew = visible.some((r: UserRole) => r.type === 'crew')
+      if (!hasCrew && visible.length > 1) {
+        visible.push({
+          type: 'new_crew',
+          label: 'Join as crew',
+          description: 'Find shifts and get paid for your work',
+          url: '/start',
+        })
+      }
 
       if (visible.length <= 1) {
         const dest = visible[0]?.url ?? '/start'

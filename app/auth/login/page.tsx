@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import Logo from '@/components/Logo'
 import { Eye, EyeOff, Mail, Phone, Lock, ArrowRight } from 'lucide-react'
 import { supabase, getAppUrl } from '@/lib/supabase'
+import { goAfterLogin } from '@/lib/post-login'
 
 type AuthMethod = 'email' | 'phone' | 'google'
 
@@ -80,7 +81,9 @@ function LoginInner() {
       return
     }
 
-    // ── Multi-role check ───────────────────────────────────────────
+    // ── Multi-role check ────────────────────────────────────────────
+    // One rule: 0 accounts → crew onboarding, exactly 1 → that account's
+    // home, 2+ → role picker. The picker shows every account the user has.
     try {
       const { data: { session } } = await supabase.auth.getSession()
       if (session) {
@@ -89,13 +92,20 @@ function LoginInner() {
         })
         if (rolesRes.ok) {
           const { roles } = await rolesRes.json()
-          // "Venue Manager" (staff) is hidden from the picker — only show it
-          // when there are 2+ pickable roles.
-          const visible = roles.filter((r: any) => r.picker !== false)
-          if (visible.length > 1) {
-            router.push('/select-role')
+
+          if (!Array.isArray(roles) || roles.length === 0) {
+            router.push(nextPath)
+            router.refresh()
             return
           }
+          if (roles.length > 1) {
+            goAfterLogin('/select-role', router)
+            return
+          }
+
+          const only = roles[0]
+          goAfterLogin(only.type === 'crew' ? nextPath : (only.url || nextPath), router)
+          return
         }
       }
     } catch {

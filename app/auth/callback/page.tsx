@@ -3,6 +3,7 @@
 import { Suspense, useEffect } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { supabase } from '@/lib/supabase'
+import { resolveCrewPostAuthRoute, goAfterLogin } from '@/lib/post-login'
 
 /**
  * /auth/callback
@@ -59,20 +60,17 @@ function AuthCallbackInner() {
           const { roles } = await rolesRes.json()
           hasCrew = roles.some((r: { type: string }) => r.type === 'crew')
 
-          // Multi-role — send them to the role picker. "Venue Manager"
-          // (staff) is hidden from the picker, so it doesn't count here.
-          const visible = roles.filter((r: any) => r.picker !== false)
-          if (visible.length > 1) {
-            router.replace('/select-role')
-            return true
+          // One rule: 2+ accounts → picker; 1 → that account's home;
+          // 0 → fall through and create the crew profile below.
+          // Navigation already happened, so return false to stop the caller
+          // from overriding it with the `next` default.
+          if (roles.length > 1) {
+            goAfterLogin('/select-role', router, 'replace')
+            return false
           }
-
-          // They belong to another Tabeza app but have no crew profile here —
-          // ask whether to join as a waiter or go to the app they already use,
-          // instead of silently creating a crew_members row.
-          if (!hasCrew && roles.length > 0) {
-            router.replace('/choose-app')
-            return true
+          if (roles.length === 1) {
+            goAfterLogin(resolveCrewPostAuthRoute(roles), router, 'replace')
+            return false
           }
         }
       } catch (err) {
